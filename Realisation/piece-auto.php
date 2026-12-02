@@ -6,7 +6,7 @@ $produits = [
         "marque" => "Brembo",
         "annee_fabrication" => 2024,
         "image" => "images/disque_frein.jpg",
-        "prix" => "1250 DH",
+        "prix" => 1250 ,
     ],
     [
         "id" => 2,
@@ -14,7 +14,7 @@ $produits = [
         "marque" => "Bosch",
         "annee_fabrication" => 2023,
         "image" => "images/filtre_huile.jpg",
-        "prix" => "120 DH",
+        "prix" => 120 ,
     ],
     [
         "id" => 3,
@@ -22,7 +22,7 @@ $produits = [
         "marque" => "Varta",
         "annee_fabrication" => 2024,
         "image" => "images/batterie_voiture.jpg",
-        "prix" => "1100 DH",
+        "prix" => 1100 ,
     ],
     [
         "id" => 4,
@@ -30,7 +30,7 @@ $produits = [
         "marque" => "NGK",
         "annee_fabrication" => 2024,
         "image" => "images/bougie_allumage.jpg",
-        "prix" => "220 DH"
+        "prix" => 220 
     ],
     [
         "id" => 5,
@@ -38,7 +38,7 @@ $produits = [
         "marque" => "Mann Filter",
         "annee_fabrication" => 2023,
         "image" => "images/filtre_air.jpg",
-        "prix" => "150 DH"
+        "prix" => 150 
     ],
     [
         "id" => 6,
@@ -46,7 +46,7 @@ $produits = [
         "marque" => "Bosch",
         "annee_fabrication" => 2024,
         "image" => "images/balais_essuie_glace.jpg",
-        "prix" => "180 DH"
+        "prix" => 180 
     ],
     [
         "id" => 7,
@@ -54,7 +54,7 @@ $produits = [
         "marque" => "Denso",
         "annee_fabrication" => 2023,
         "image" => "images/sonde_lambda.jpg",
-        "prix" => "950 DH"
+        "prix" => 950 
     ],
     [
         "id" => 8,
@@ -62,7 +62,7 @@ $produits = [
         "marque" => "SKF",
         "annee_fabrication" => 2024,
         "image" => "images/kit_distribution.jpg",
-        "prix" => "780 DH"
+        "prix" => 780 
     ],
     [
         "id" => 9,
@@ -70,7 +70,7 @@ $produits = [
         "marque" => "Valeo",
         "annee_fabrication" => 2024,
         "image" => "images/phare_avant.jpg",
-        "prix" => "2200 DH"
+        "prix" => 2200 
     ],
     [
         "id" => 10,
@@ -78,7 +78,7 @@ $produits = [
         "marque" => "TRW",
         "annee_fabrication" => 2024,
         "image" => "images/plaquettes_frein.jpg",
-        "prix" => "420 DH"
+        "prix" => 420 
     ],
     [
         "id" => 11,
@@ -86,7 +86,7 @@ $produits = [
         "marque" => "Shell",
         "annee_fabrication" => 2024,
         "image" => "images/liquide_refroidissement.jpg",
-        "prix" => "140 DH"
+        "prix" => 140 
     ],
     [
         "id" => 12,
@@ -94,7 +94,7 @@ $produits = [
         "marque" => "Mahle",
         "annee_fabrication" => 2023,
         "image" => "images/filtre_carburant.jpg",
-        "prix" => "130 DH"
+        "prix" => 130, 
     ]
 ];
 

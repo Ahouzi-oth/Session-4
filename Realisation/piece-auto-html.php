@@ -58,7 +58,7 @@
                 <p class="evaluation">⭐ 4.8 (120 avis)</p>
 
                 <div class="sub-infos">
-                    <p class="prix"><?= $produit["prix"] ?></p>
+                    <p class="prix"><?= $produit["prix"] ?> DH </p>
 
                     <a class="ajouter-panier" href=""><i class="fa-solid fa-cart-arrow-down"></i> ajouter au panier </a>
                 </div>
